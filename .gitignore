@@ -7,6 +7,7 @@ assets/images/uploads/
 
 config/maps.php
 config/test.php
+config/db.php
 test.php
 
 .env
