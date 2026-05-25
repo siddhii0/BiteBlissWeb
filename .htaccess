@@ -1,0 +1,11 @@
+Options -Indexes
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_URI} ^/config/
+RewriteRule ^.*$ - [F,L]
+
+<FilesMatch "\.(sql|log|ini)$">
+Order Allow,Deny
+Deny from all
+</FilesMatch>

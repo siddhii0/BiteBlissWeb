@@ -1,0 +1,14 @@
+.vscode/
+Thumbs.db
+desktop.ini
+*.log
+
+assets/images/uploads/
+
+config/maps.php
+config/test.php
+test.php
+
+.env
+vendor/
+node_modules/
